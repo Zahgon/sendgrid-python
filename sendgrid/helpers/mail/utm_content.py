@@ -19,7 +19,7 @@ class UtmContent(object):
 
         :rtype: string
         """
-        return self._utm_content
+        pass
 
     @utm_content.setter
     def utm_content(self, value):
@@ -28,7 +28,7 @@ class UtmContent(object):
         :param value: Used to differentiate your campaign from advertisements.
         :type value: string
         """
-        self._utm_content = value
+        pass
 
     def get(self):
         """

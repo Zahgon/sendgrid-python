@@ -23,7 +23,7 @@ class AmpHtmlContent(Content):
 
         :rtype: string
         """
-        return "text/x-amp-html"
+        pass
 
     @property
     def content(self):
@@ -31,7 +31,7 @@ class AmpHtmlContent(Content):
 
         :rtype: string
         """
-        return self._content
+        pass
 
     @content.setter
     def content(self, value):
@@ -40,8 +40,7 @@ class AmpHtmlContent(Content):
         :param value: The actual AMP HTML content.
         :type value: string
         """
-        self._validator.validate_message_dict(value)
-        self._content = value
+        pass
 
     def get(self):
         """

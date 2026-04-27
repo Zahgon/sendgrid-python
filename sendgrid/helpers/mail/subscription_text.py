@@ -21,7 +21,7 @@ class SubscriptionText(object):
 
         :rtype: string
         """
-        return self._subscription_text
+        pass
 
     @subscription_text.setter
     def subscription_text(self, value):
@@ -33,7 +33,7 @@ class SubscriptionText(object):
                       the tag <% %>
         :type value: string
         """
-        self._subscription_text = value
+        pass
 
     def get(self):
         """

@@ -38,7 +38,7 @@ class SubscriptionTracking(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -47,7 +47,7 @@ class SubscriptionTracking(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def text(self):
@@ -56,7 +56,7 @@ class SubscriptionTracking(object):
 
         :rtype: string
         """
-        return self._text
+        pass
 
     @text.setter
     def text(self, value):
@@ -68,7 +68,7 @@ class SubscriptionTracking(object):
                       using the tag <% %>
         :type value: string
         """
-        self._text = value
+        pass
 
     @property
     def html(self):
@@ -77,7 +77,7 @@ class SubscriptionTracking(object):
 
         :rtype: string
         """
-        return self._html
+        pass
 
     @html.setter
     def html(self, value):
@@ -89,7 +89,7 @@ class SubscriptionTracking(object):
                       using the tag <% %>
         :type value: string
         """
-        self._html = value
+        pass
 
     @property
     def substitution_tag(self):
@@ -100,7 +100,7 @@ class SubscriptionTracking(object):
 
         :rtype: string
         """
-        return self._substitution_tag
+        pass
 
     @substitution_tag.setter
     def substitution_tag(self, value):
@@ -117,7 +117,7 @@ class SubscriptionTracking(object):
                       formatting.
         :type value: string
         """
-        self._substitution_tag = value
+        pass
 
     def get(self):
         """

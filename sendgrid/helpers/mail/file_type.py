@@ -18,7 +18,7 @@ class FileType(object):
 
         :rtype: string
         """
-        return self._file_type
+        pass
 
     @file_type.setter
     def file_type(self, mime_type):
@@ -27,7 +27,7 @@ class FileType(object):
         :param mime_type: The MIME type of the content you are attaching.
         :rtype mime_type: string
         """
-        self._file_type = mime_type
+        pass
 
     def get(self):
         """

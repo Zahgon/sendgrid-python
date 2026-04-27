@@ -24,7 +24,7 @@ class PlainTextContent(Content):
 
         :rtype: string
         """
-        return "text/plain"
+        pass
 
     @property
     def content(self):
@@ -32,7 +32,7 @@ class PlainTextContent(Content):
 
         :rtype: string
         """
-        return self._content
+        pass
 
     @content.setter
     def content(self, value):
@@ -41,8 +41,7 @@ class PlainTextContent(Content):
         :param value: The actual text content.
         :type value: string
         """
-        self._validator.validate_message_dict(value)
-        self._content = value
+        pass
 
     def get(self):
         """

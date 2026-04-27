@@ -23,18 +23,13 @@ config = Config()
 @app.route('/', methods=['GET'])
 def index():
     """Show index page to confirm that server is running."""
-    return render_template('index.html')
+    pass
 
 
 @app.route(config.endpoint, methods=['POST'])
 def inbound_parse():
     """Process POST from Inbound Parse and print received data."""
-    parse = Parse(config, request)
-    # Sample processing action
-    print(parse.key_values())
-    # Tell SendGrid's Inbound Parse to stop sending POSTs
-    # Everything is 200 OK :)
-    return "OK"
+    pass
 
 
 if __name__ == '__main__':

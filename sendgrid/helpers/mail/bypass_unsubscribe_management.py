@@ -25,7 +25,7 @@ class BypassUnsubscribeManagement(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -34,7 +34,7 @@ class BypassUnsubscribeManagement(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     def get(self):
         """

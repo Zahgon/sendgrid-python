@@ -28,8 +28,7 @@ class EventWebhook:
         :return: An EllipticCurvePublicKey object using the ECDSA algorithm
         :rtype cryptography.hazmat.primitives.asymmetric.ec.EllipticCurvePublicKey
         """
-        pem_key = "-----BEGIN PUBLIC KEY-----\n" + public_key + "\n-----END PUBLIC KEY-----"
-        return load_pem_public_key(pem_key.encode("utf-8"))
+        pass
 
     def verify_signature(self, payload, signature, timestamp, public_key=None):
         """
@@ -45,12 +44,4 @@ class EventWebhook:
         :type public_key: cryptography.hazmat.primitives.asymmetric.ec.EllipticCurvePublicKey
         :return: true or false if signature is valid
         """
-        timestamped_payload = (timestamp + payload).encode('utf-8')
-        decoded_signature = base64.b64decode(signature)
-
-        key = public_key or self.public_key
-        try:
-            key.verify(decoded_signature, timestamped_payload, ec.ECDSA(hashes.SHA256()))
-            return True
-        except InvalidSignature:
-            return False
+        pass

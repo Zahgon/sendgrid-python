@@ -28,7 +28,7 @@ class OpenTracking(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -37,7 +37,7 @@ class OpenTracking(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def substitution_tag(self):
@@ -47,7 +47,7 @@ class OpenTracking(object):
 
         :rtype: string
         """
-        return self._substitution_tag
+        pass
 
     @substitution_tag.setter
     def substitution_tag(self, value):
@@ -62,7 +62,7 @@ class OpenTracking(object):
 
         :type value: string
         """
-        self._substitution_tag = value
+        pass
 
     def get(self):
         """

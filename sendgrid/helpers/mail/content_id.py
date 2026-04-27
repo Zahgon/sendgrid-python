@@ -24,7 +24,7 @@ class ContentId(object):
 
         :rtype: string
         """
-        return self._content_id
+        pass
 
     @content_id.setter
     def content_id(self, value):
@@ -38,7 +38,7 @@ class ContentId(object):
         is an image, allowing the file to be displayed within the email body.
         :type value: string
         """
-        self._content_id = value
+        pass
 
     def get(self):
         """

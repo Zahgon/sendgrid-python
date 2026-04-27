@@ -18,7 +18,7 @@ class TemplateId(object):
 
         :rtype: string
         """
-        return self._template_id
+        pass
 
     @template_id.setter
     def template_id(self, value):
@@ -27,7 +27,7 @@ class TemplateId(object):
         :param value:  The template id for the message
         :type value: string
         """
-        self._template_id = value
+        pass
 
     def get(self):
         """

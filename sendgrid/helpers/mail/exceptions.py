@@ -36,7 +36,7 @@ class ApiKeyIncludedException(SendGridException):
 
         :rtype: string
         """
-        return self._expression
+        pass
 
     @expression.setter
     def expression(self, value):
@@ -45,7 +45,7 @@ class ApiKeyIncludedException(SendGridException):
         :param value: Input expression in which the error occurred
         :type value: string
         """
-        self._expression = value
+        pass
 
     @property
     def message(self):
@@ -53,7 +53,7 @@ class ApiKeyIncludedException(SendGridException):
 
         :rtype: string
         """
-        return self._message
+        pass
 
     @message.setter
     def message(self, value):
@@ -62,4 +62,4 @@ class ApiKeyIncludedException(SendGridException):
         :param value: Explanation of the error
         :type value: string
         """
-        self._message = value
+        pass

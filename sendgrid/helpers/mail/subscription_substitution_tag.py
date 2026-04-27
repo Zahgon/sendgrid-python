@@ -29,7 +29,7 @@ class SubscriptionSubstitutionTag(object):
 
         :rtype: string
         """
-        return self._subscription_substitution_tag
+        pass
 
     @subscription_substitution_tag.setter
     def subscription_substitution_tag(self, value):
@@ -45,7 +45,7 @@ class SubscriptionSubstitutionTag(object):
                       tag's location, with no additional formatting.
         :type value: string
         """
-        self._subscription_substitution_tag = value
+        pass
 
     def get(self):
         """

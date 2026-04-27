@@ -18,7 +18,7 @@ class Category(object):
 
         :rtype: string
         """
-        return self._name
+        pass
 
     @name.setter
     def name(self, value):
@@ -28,7 +28,7 @@ class Category(object):
                       characters.
         :type value: string
         """
-        self._name = value
+        pass
 
     def get(self):
         """

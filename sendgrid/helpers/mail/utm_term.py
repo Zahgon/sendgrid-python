@@ -19,7 +19,7 @@ class UtmTerm(object):
 
         :rtype: string
         """
-        return self._utm_term
+        pass
 
     @utm_term.setter
     def utm_term(self, value):
@@ -28,7 +28,7 @@ class UtmTerm(object):
         :param value: Used to identify any paid keywords.
         :type value: string
         """
-        self._utm_term = value
+        pass
 
     def get(self):
         """

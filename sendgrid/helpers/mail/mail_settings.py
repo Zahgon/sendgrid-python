@@ -74,7 +74,7 @@ class MailSettings(object):
 
         :rtype: BCCSettings
         """
-        return self._bcc_settings
+        pass
 
     @bcc_settings.setter
     def bcc_settings(self, value):
@@ -83,7 +83,7 @@ class MailSettings(object):
         :param value: The BCC Settings of this MailSettings.
         :type value: BCCSettings
         """
-        self._bcc_settings = value
+        pass
 
     @property
     def bypass_bounce_management(self):
@@ -91,7 +91,7 @@ class MailSettings(object):
 
         :rtype: BypassBounceManagement
         """
-        return self._bypass_bounce_management
+        pass
 
     @bypass_bounce_management.setter
     def bypass_bounce_management(self, value):
@@ -100,7 +100,7 @@ class MailSettings(object):
         :param value: Whether this MailSettings bypasses bounce management.
         :type value: BypassBounceManagement
         """
-        self._bypass_bounce_management = value
+        pass
 
     @property
     def bypass_list_management(self):
@@ -108,7 +108,7 @@ class MailSettings(object):
 
         :rtype: BypassListManagement
         """
-        return self._bypass_list_management
+        pass
 
     @bypass_list_management.setter
     def bypass_list_management(self, value):
@@ -117,7 +117,7 @@ class MailSettings(object):
         :param value: Whether this MailSettings bypasses list management.
         :type value: BypassListManagement
         """
-        self._bypass_list_management = value
+        pass
 
     @property
     def bypass_spam_management(self):
@@ -125,7 +125,7 @@ class MailSettings(object):
 
         :rtype: BypassSpamManagement
         """
-        return self._bypass_spam_management
+        pass
 
     @bypass_spam_management.setter
     def bypass_spam_management(self, value):
@@ -134,7 +134,7 @@ class MailSettings(object):
         :param value: Whether this MailSettings bypasses spam management.
         :type value: BypassSpamManagement
         """
-        self._bypass_spam_management = value
+        pass
 
     @property
     def bypass_unsubscribe_management(self):
@@ -142,7 +142,7 @@ class MailSettings(object):
 
         :rtype: BypassUnsubscribeManagement
         """
-        return self._bypass_unsubscribe_management
+        pass
 
     @bypass_unsubscribe_management.setter
     def bypass_unsubscribe_management(self, value):
@@ -151,7 +151,7 @@ class MailSettings(object):
         :param value: Whether this MailSettings bypasses unsubscribe management.
         :type value: BypassUnsubscribeManagement
         """
-        self._bypass_unsubscribe_management = value
+        pass
 
     @property
     def footer_settings(self):
@@ -159,7 +159,7 @@ class MailSettings(object):
 
         :rtype: FooterSettings
         """
-        return self._footer_settings
+        pass
 
     @footer_settings.setter
     def footer_settings(self, value):
@@ -168,7 +168,7 @@ class MailSettings(object):
         :param value: The default footer specified by this MailSettings.
         :type value: FooterSettings
         """
-        self._footer_settings = value
+        pass
 
     @property
     def sandbox_mode(self):
@@ -176,7 +176,7 @@ class MailSettings(object):
 
         :rtype: SandBoxMode
         """
-        return self._sandbox_mode
+        pass
 
     @sandbox_mode.setter
     def sandbox_mode(self, value):
@@ -185,7 +185,7 @@ class MailSettings(object):
         :param value: Whether this MailSettings enables sandbox mode.
         :type value: SandBoxMode
         """
-        self._sandbox_mode = value
+        pass
 
     @property
     def spam_check(self):
@@ -193,7 +193,7 @@ class MailSettings(object):
 
         :rtype: SpamCheck
         """
-        return self._spam_check
+        pass
 
     @spam_check.setter
     def spam_check(self, value):
@@ -203,7 +203,7 @@ class MailSettings(object):
                       for spam.
         :type value: SpamCheck
         """
-        self._spam_check = value
+        pass
 
     def get(self):
         """

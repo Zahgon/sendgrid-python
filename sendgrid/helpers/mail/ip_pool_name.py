@@ -19,7 +19,7 @@ class IpPoolName(object):
 
         :rtype: string
         """
-        return self._ip_pool_name
+        pass
 
     @ip_pool_name.setter
     def ip_pool_name(self, value):
@@ -28,7 +28,7 @@ class IpPoolName(object):
         :param value: The IP Pool that you would like to send this email from.
         :type value: string
         """
-        self._ip_pool_name = value
+        pass
 
     def get(self):
         """

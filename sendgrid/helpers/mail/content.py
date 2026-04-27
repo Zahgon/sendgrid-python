@@ -33,7 +33,7 @@ class Content(object):
 
         :rtype: string
         """
-        return self._mime_type
+        pass
 
     @mime_type.setter
     def mime_type(self, value):
@@ -45,7 +45,7 @@ class Content(object):
         For example, "text/plain" or "text/html" or "text/x-amp-html".
         :type value: string
         """
-        self._mime_type = value
+        pass
 
     @property
     def content(self):
@@ -53,7 +53,7 @@ class Content(object):
 
         :rtype: string
         """
-        return self._content
+        pass
 
     @content.setter
     def content(self, value):
@@ -62,8 +62,7 @@ class Content(object):
         :param value: The actual content (of the specified mime type).
         :type value: string
         """
-        self._validator.validate_message_dict(value)
-        self._content = value
+        pass
 
     def get(self):
         """

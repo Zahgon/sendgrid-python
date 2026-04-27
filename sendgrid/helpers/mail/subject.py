@@ -23,7 +23,7 @@ class Subject(object):
 
         :rtype: string
         """
-        return self._subject
+        pass
 
     @subject.setter
     def subject(self, value):
@@ -32,7 +32,7 @@ class Subject(object):
         :param value: The subject of an email.
         :type value: string
         """
-        self._subject = value
+        pass
 
     @property
     def personalization(self):
@@ -40,7 +40,7 @@ class Subject(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -50,7 +50,7 @@ class Subject(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def __str__(self):
         """Get a JSON representation of this Mail request.

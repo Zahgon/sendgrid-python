@@ -19,7 +19,7 @@ class UtmMedium(object):
 
         :rtype: string
         """
-        return self._utm_medium
+        pass
 
     @utm_medium.setter
     def utm_medium(self, value):
@@ -28,7 +28,7 @@ class UtmMedium(object):
         :param value: Name of the marketing medium. (e.g. Email)
         :type value: string
         """
-        self._utm_medium = value
+        pass
 
     def get(self):
         """

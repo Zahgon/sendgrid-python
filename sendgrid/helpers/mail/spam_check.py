@@ -32,7 +32,7 @@ class SpamCheck(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -41,7 +41,7 @@ class SpamCheck(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def threshold(self):
@@ -51,7 +51,7 @@ class SpamCheck(object):
 
         :rtype: int
         """
-        return self._threshold
+        pass
 
     @threshold.setter
     def threshold(self, value):
@@ -65,10 +65,7 @@ class SpamCheck(object):
                       most likely to be considered as spam.
         :type value: int
         """
-        if isinstance(value, SpamThreshold):
-            self._threshold = value
-        else:
-            self._threshold = SpamThreshold(value)
+        pass
 
     @property
     def post_to_url(self):
@@ -77,7 +74,7 @@ class SpamCheck(object):
 
         :rtype: string
         """
-        return self._post_to_url
+        pass
 
     @post_to_url.setter
     def post_to_url(self, value):
@@ -88,10 +85,7 @@ class SpamCheck(object):
         If defined, a copy of your email and its spam report will be sent here.
         :type value: string
         """
-        if isinstance(value, SpamUrl):
-            self._post_to_url = value
-        else:
-            self._post_to_url = SpamUrl(value)
+        pass
 
     def get(self):
         """

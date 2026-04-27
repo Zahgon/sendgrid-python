@@ -31,7 +31,7 @@ class Substitution(object):
 
         :rtype key: string
         """
-        return self._key
+        pass
 
     @key.setter
     def key(self, value):
@@ -40,7 +40,7 @@ class Substitution(object):
         :param key: The substitution key.
         :type key: string
         """
-        self._key = value
+        pass
 
     @property
     def value(self):
@@ -48,7 +48,7 @@ class Substitution(object):
 
         :rtype value: string
         """
-        return str(self._value) if isinstance(self._value, int) else self._value
+        pass
 
     @value.setter
     def value(self, value):
@@ -57,7 +57,7 @@ class Substitution(object):
         :param value: The substitution value.
         :type value: string
         """
-        self._value = value
+        pass
 
     @property
     def personalization(self):
@@ -65,7 +65,7 @@ class Substitution(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -75,7 +75,7 @@ class Substitution(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def get(self):
         """

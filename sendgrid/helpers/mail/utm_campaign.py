@@ -19,7 +19,7 @@ class UtmCampaign(object):
 
         :rtype: string
         """
-        return self._utm_campaign
+        pass
 
     @utm_campaign.setter
     def utm_campaign(self, value):
@@ -28,7 +28,7 @@ class UtmCampaign(object):
         :param value: The name of the campaign
         :type value: string
         """
-        self._utm_campaign = value
+        pass
 
     def get(self):
         """

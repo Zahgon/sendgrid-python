@@ -28,7 +28,7 @@ class BccSettings(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -37,7 +37,7 @@ class BccSettings(object):
         :type param: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def email(self):
@@ -45,7 +45,7 @@ class BccSettings(object):
 
         :rtype: string
         """
-        return self._email
+        pass
 
     @email.setter
     def email(self, value):
@@ -54,7 +54,7 @@ class BccSettings(object):
         :param value: The email address that you would like to receive the BCC.
         :type value: string
         """
-        self._email = value
+        pass
 
     def get(self):
         """

@@ -18,7 +18,7 @@ class FooterText(object):
 
         :rtype: string
         """
-        return self._footer_text
+        pass
 
     @footer_text.setter
     def footer_text(self, value):
@@ -27,7 +27,7 @@ class FooterText(object):
         :param value: The plain text content of your footer.
         :type value: string
         """
-        self._footer_text = value
+        pass
 
     def get(self):
         """

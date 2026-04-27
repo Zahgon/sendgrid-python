@@ -20,7 +20,7 @@ class UtmSource(object):
 
         :rtype: string
         """
-        return self._utm_source
+        pass
 
     @utm_source.setter
     def utm_source(self, value):
@@ -31,7 +31,7 @@ class UtmSource(object):
         (e.g. Google, SomeDomain.com, or Marketing Email)
         :type value: string
         """
-        self._utm_source = value
+        pass
 
     def get(self):
         """

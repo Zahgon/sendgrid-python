@@ -35,7 +35,7 @@ class Send(object):
     @property
     def url(self):
         """URL to send to."""
-        return self._url
+        pass
 
 
 def main():

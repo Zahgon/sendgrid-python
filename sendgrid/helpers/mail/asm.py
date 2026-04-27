@@ -28,7 +28,7 @@ class Asm(object):
 
         :rtype: GroupId
         """
-        return self._group_id
+        pass
 
     @group_id.setter
     def group_id(self, value):
@@ -37,10 +37,7 @@ class Asm(object):
         :param value: ID of an unsubscribe group
         :type value: GroupId, int, required
         """
-        if isinstance(value, GroupId):
-            self._group_id = value
-        else:
-            self._group_id = GroupId(value)
+        pass
 
     @property
     def groups_to_display(self):
@@ -49,7 +46,7 @@ class Asm(object):
 
         :rtype: GroupsToDisplay
         """
-        return self._groups_to_display
+        pass
 
     @groups_to_display.setter
     def groups_to_display(self, value):
@@ -59,10 +56,7 @@ class Asm(object):
         :param groups_to_display: Unsubscribe groups to display
         :type groups_to_display: GroupsToDisplay, list(int), optional
         """
-        if isinstance(value, GroupsToDisplay):
-            self._groups_to_display = value
-        else:
-            self._groups_to_display = GroupsToDisplay(value)
+        pass
 
     def get(self):
         """

@@ -33,7 +33,7 @@ class SendAt(object):
 
         :rtype: integer
         """
-        return self._send_at
+        pass
 
     @send_at.setter
     def send_at(self, value):
@@ -42,7 +42,7 @@ class SendAt(object):
         :param value: A unix timestamp.
         :type value: integer
         """
-        self._send_at = value
+        pass
 
     @property
     def personalization(self):
@@ -50,7 +50,7 @@ class SendAt(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -60,7 +60,7 @@ class SendAt(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def __str__(self):
         """Get a JSON representation of this object.

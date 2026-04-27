@@ -18,7 +18,7 @@ class FooterHtml(object):
 
         :rtype: string
         """
-        return self._footer_html
+        pass
 
     @footer_html.setter
     def footer_html(self, html):
@@ -27,7 +27,7 @@ class FooterHtml(object):
         :param html: The html content of your footer.
         :type html: string
         """
-        self._footer_html = html
+        pass
 
     def get(self):
         """

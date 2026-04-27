@@ -22,7 +22,7 @@ class BatchId(object):
 
         :rtype: string
         """
-        return self._batch_id
+        pass
 
     @batch_id.setter
     def batch_id(self, value):
@@ -31,7 +31,7 @@ class BatchId(object):
         :param value: Batch Id
         :type value: string
         """
-        self._batch_id = value
+        pass
 
     def __str__(self):
         """Get a JSON representation of this object.

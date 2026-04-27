@@ -23,7 +23,7 @@ class Section(object):
 
         :rtype key: string
         """
-        return self._key
+        pass
 
     @key.setter
     def key(self, value):
@@ -32,7 +32,7 @@ class Section(object):
         :param key: section of code key
         :type key: string
         """
-        self._key = value
+        pass
 
     @property
     def value(self):
@@ -40,7 +40,7 @@ class Section(object):
 
         :rtype: string
         """
-        return self._value
+        pass
 
     @value.setter
     def value(self, value):
@@ -49,7 +49,7 @@ class Section(object):
         :param value: A section of code's value.
         :type value: string
         """
-        self._value = value
+        pass
 
     def get(self):
         """

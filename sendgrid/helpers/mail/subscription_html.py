@@ -21,7 +21,7 @@ class SubscriptionHtml(object):
 
         :rtype: string
         """
-        return self._subscription_html
+        pass
 
     @subscription_html.setter
     def subscription_html(self, value):
@@ -33,7 +33,7 @@ class SubscriptionHtml(object):
                       the tag <% %>
         :type value: string
         """
-        self._subscription_html = value
+        pass
 
     def get(self):
         """

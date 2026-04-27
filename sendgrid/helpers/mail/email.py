@@ -65,7 +65,7 @@ class Email(object):
 
         :rtype: string
         """
-        return self._name
+        pass
 
     @name.setter
     def name(self, value):
@@ -74,10 +74,7 @@ class Email(object):
         :param value: Name associated with this email.
         :type value: string
         """
-        if not (value is None or isinstance(value, basestring)):
-            raise TypeError('name must be of type string.')
-
-        self._name = value
+        pass
 
     @property
     def email(self):
@@ -89,7 +86,7 @@ class Email(object):
 
         :rtype: string
         """
-        return self._email
+        pass
 
     @email.setter
     def email(self, value):
@@ -105,7 +102,7 @@ class Email(object):
         on valid email addresses.
         :type value: string
         """
-        self._email = value
+        pass
 
     @property
     def substitutions(self):
@@ -117,7 +114,7 @@ class Email(object):
 
         :rtype: list(Substitution)
         """
-        return self._substitutions
+        pass
 
     @substitutions.setter
     def substitutions(self, value):
@@ -134,7 +131,7 @@ class Email(object):
         personalization object.
         :type value: list(Substitution)
         """
-        self._substitutions = value
+        pass
 
     @property
     def dynamic_template_data(self):
@@ -142,7 +139,7 @@ class Email(object):
 
         :rtype: DynamicTemplateData
         """
-        return self._dynamic_template_data
+        pass
 
     @dynamic_template_data.setter
     def dynamic_template_data(self, value):
@@ -151,7 +148,7 @@ class Email(object):
         :param value: DynamicTemplateData
         :type value: DynamicTemplateData
         """
-        self._dynamic_template_data = value
+        pass
 
     @property
     def subject(self):
@@ -159,7 +156,7 @@ class Email(object):
 
         :rtype: string
         """
-        return self._subject
+        pass
 
     @subject.setter
     def subject(self, value):
@@ -168,7 +165,7 @@ class Email(object):
         :param value: Subject for this sender or recipient.
         :type value: string, optional
         """
-        self._subject = value
+        pass
 
     @property
     def personalization(self):
@@ -176,7 +173,7 @@ class Email(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -186,7 +183,7 @@ class Email(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def parse_email(self, email_info):
         """Allows passing emails as "Example Name <example@example.com>"
@@ -195,22 +192,7 @@ class Email(object):
                            "Example Name <example@example.com>"
         :type email_info: string
         """
-        name, email = rfc822.parseaddr(email_info)
-
-        # more than likely a string was passed here instead of an email address
-        if "@" not in email:
-            name = email
-            email = None
-
-        if not name:
-            name = None
-
-        if not email:
-            email = None
-
-        self.name = name
-        self.email = email
-        return name, email
+        pass
 
     def get(self):
         """

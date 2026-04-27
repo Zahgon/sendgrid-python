@@ -26,7 +26,7 @@ class SpamThreshold(object):
 
         :rtype: integer
         """
-        return self._spam_threshold
+        pass
 
     @spam_threshold.setter
     def spam_threshold(self, value):
@@ -41,7 +41,7 @@ class SpamThreshold(object):
         considered as spam.
         :type value: integer
         """
-        self._spam_threshold = value
+        pass
 
     def get(self):
         """

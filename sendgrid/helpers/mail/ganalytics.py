@@ -45,8 +45,7 @@ class Ganalytics(object):
         :param value: Value to be set, ignored if None
         :type value: Any
         """
-        if value is not None:
-            setattr(self, field, value)
+        pass
 
     @property
     def enable(self):
@@ -54,7 +53,7 @@ class Ganalytics(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -63,7 +62,7 @@ class Ganalytics(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def utm_source(self):
@@ -72,7 +71,7 @@ class Ganalytics(object):
 
         :rtype: string
         """
-        return self._utm_source
+        pass
 
     @utm_source.setter
     def utm_source(self, value):
@@ -83,7 +82,7 @@ class Ganalytics(object):
         e.g. Google, SomeDomain.com, or Marketing Email
         :type value: string
         """
-        self._utm_source = value
+        pass
 
     @property
     def utm_medium(self):
@@ -91,7 +90,7 @@ class Ganalytics(object):
 
         :rtype: string
         """
-        return self._utm_medium
+        pass
 
     @utm_medium.setter
     def utm_medium(self, value):
@@ -100,7 +99,7 @@ class Ganalytics(object):
         :param value: Name of the marketing medium (e.g. Email).
         :type value: string
         """
-        self._utm_medium = value
+        pass
 
     @property
     def utm_term(self):
@@ -108,7 +107,7 @@ class Ganalytics(object):
 
         :rtype: string
         """
-        return self._utm_term
+        pass
 
     @utm_term.setter
     def utm_term(self, value):
@@ -117,7 +116,7 @@ class Ganalytics(object):
         :param value: Used to identify any paid keywords.
         :type value: string
         """
-        self._utm_term = value
+        pass
 
     @property
     def utm_content(self):
@@ -125,7 +124,7 @@ class Ganalytics(object):
 
         :rtype: string
         """
-        return self._utm_content
+        pass
 
     @utm_content.setter
     def utm_content(self, value):
@@ -134,7 +133,7 @@ class Ganalytics(object):
         :param value: Used to differentiate your campaign from advertisements.
         :type value: string
         """
-        self._utm_content = value
+        pass
 
     @property
     def utm_campaign(self):
@@ -142,7 +141,7 @@ class Ganalytics(object):
 
         :rtype: string
         """
-        return self._utm_campaign
+        pass
 
     @utm_campaign.setter
     def utm_campaign(self, value):
@@ -151,7 +150,7 @@ class Ganalytics(object):
         :param value: The name of the campaign.
         :type value: string
         """
-        self._utm_campaign = value
+        pass
 
     def get(self):
         """

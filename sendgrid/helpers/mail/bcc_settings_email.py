@@ -19,7 +19,7 @@ class BccSettingsEmail(object):
 
         :rtype: string
         """
-        return self._bcc_settings_email
+        pass
 
     @bcc_settings_email.setter
     def bcc_settings_email(self, value):
@@ -28,7 +28,7 @@ class BccSettingsEmail(object):
         :param value: The email address that you would like to receive the BCC
         :type value: string
         """
-        self._bcc_settings_email = value
+        pass
 
     def get(self):
         """

@@ -27,39 +27,31 @@ class Config(object):
     def init_environment():
         """Allow variables assigned in .env available using
            os.environ.get('VAR_NAME')"""
-        base_path = os.path.abspath(os.path.dirname(__file__))
-        env_path = '{0}/.env'.format(base_path)
-        if os.path.exists(env_path):
-            with open(env_path) as f:
-                lines = f.readlines()
-                for line in lines:
-                    var = line.strip().split('=')
-                    if len(var) == 2:
-                        os.environ[var[0]] = var[1]
+        pass
 
     @property
     def debug_mode(self):
         """Flask debug mode - set to False in production."""
-        return self._debug_mode
+        pass
 
     @property
     def endpoint(self):
         """Endpoint to receive Inbound Parse POSTs."""
-        return self._endpoint
+        pass
 
     @property
     def host(self):
         """URL that the sender will POST to."""
-        return self._host
+        pass
 
     @property
     def keys(self):
         """Incoming Parse fields to parse. For reference, see
         https://sendgrid.com/docs/Classroom/Basics/Inbound_Parse_Webhook/setting_up_the_inbound_parse_webhook.html
         """
-        return self._keys
+        pass
 
     @property
     def port(self):
         """Port to listen on."""
-        return self._port
+        pass

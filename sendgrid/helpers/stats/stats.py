@@ -58,7 +58,7 @@ class Stats(object):
 
         :rtype: string
         """        
-        return self._start_date
+        pass
 
     @start_date.setter
     def start_date(self, value):
@@ -67,7 +67,7 @@ class Stats(object):
         :param value: Date representing when stats should begin
         :type value: string
         """
-        self._start_date = value
+        pass
 
     @property
     def end_date(self):
@@ -75,7 +75,7 @@ class Stats(object):
 
         :rtype: string
         """  
-        return self._end_date
+        pass
 
     @end_date.setter
     def end_date(self, value):
@@ -84,7 +84,7 @@ class Stats(object):
         :param value: Date representing when stats should end
         :type value: string
         """
-        self._end_date = value
+        pass
 
     @property
     def aggregated_by(self):
@@ -92,7 +92,7 @@ class Stats(object):
 
         :rtype: string
         """        
-        return self._aggregated_by
+        pass
 
     @aggregated_by.setter
     def aggregated_by(self, value):
@@ -101,7 +101,7 @@ class Stats(object):
         :param value: Period for how keys will get formatted
         :type value: string
         """        
-        self._aggregated_by = value
+        pass
 
     @property
     def sort_by_metric(self):
@@ -109,7 +109,7 @@ class Stats(object):
 
         :rtype: string
         """        
-        return self._sort_by_metric
+        pass
 
     @sort_by_metric.setter
     def sort_by_metric(self, value):
@@ -118,7 +118,7 @@ class Stats(object):
         :param value: Chosen metric stats will by sorted by
         :type value: string
         """        
-        self._sort_by_metric = value
+        pass
 
     @property
     def sort_by_direction(self):
@@ -126,7 +126,7 @@ class Stats(object):
 
         :rtype: string
         """        
-        return self._sort_by_direction
+        pass
 
     @sort_by_direction.setter
     def sort_by_direction(self, value):
@@ -135,7 +135,7 @@ class Stats(object):
         :param value: Direction of data, either 'asc' or 'desc'
         :type value: string
         """        
-        self._sort_by_direction = value
+        pass
 
     @property
     def limit(self):
@@ -143,7 +143,7 @@ class Stats(object):
 
         :rtype: int
         """        
-        return self._limit
+        pass
 
     @limit.setter
     def limit(self, value):
@@ -152,7 +152,7 @@ class Stats(object):
         :param value: Max amount of results
         :type value: int
         """        
-        self._limit = value
+        pass
 
     @property
     def offset(self):
@@ -160,7 +160,7 @@ class Stats(object):
 
         :rtype: int
         """        
-        return self._offset
+        pass
 
     @offset.setter
     def offset(self, value):
@@ -169,7 +169,7 @@ class Stats(object):
         :param value: Number of positions to move from starting point
         :type value: int
         """        
-        self._offset = value
+        pass
 
 
 class CategoryStats(Stats):
@@ -225,7 +225,7 @@ class CategoryStats(Stats):
 
         :rtype: list(Category)
         """        
-        return self._categories
+        pass
 
     def add_category(self, category):
         """Appends a category to this object's category list
@@ -233,9 +233,7 @@ class CategoryStats(Stats):
         :param category: Category to append to CategoryStats
         :type category: Category
         """
-        if self._categories is None:
-            self._categories = []
-        self._categories.append(category)
+        pass
 
 
 class SubuserStats(Stats):
@@ -291,7 +289,7 @@ class SubuserStats(Stats):
 
         :rtype: list(Subuser)
         """
-        return self._subusers
+        pass
 
     def add_subuser(self, subuser):
         """Appends a subuser to this object's subuser list
@@ -299,9 +297,7 @@ class SubuserStats(Stats):
         :param subuser: Subuser to append to SubuserStats
         :type subuser: Subuser
         """
-        if self._subusers is None:
-            self._subusers = []
-        self._subusers.append(subuser)
+        pass
 
 
 class Category(object):
@@ -324,7 +320,7 @@ class Category(object):
 
         :rtype: string
         """
-        return self._name
+        pass
 
     @name.setter
     def name(self, value):
@@ -333,7 +329,7 @@ class Category(object):
         :param value: name of the statistical category
         :type value: string
         """        
-        self._name = value
+        pass
 
     def get(self):
         """
@@ -364,7 +360,7 @@ class Subuser(object):
 
         :rtype: string
         """        
-        return self._name
+        pass
 
     @name.setter
     def name(self, value):
@@ -373,7 +369,7 @@ class Subuser(object):
         :param value: name of the subuser
         :type value: string
         """        
-        self._name = value
+        pass
 
     def get(self):
         """

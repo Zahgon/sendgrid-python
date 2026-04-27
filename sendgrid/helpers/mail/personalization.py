@@ -17,33 +17,10 @@ class Personalization(object):
         self._dynamic_template_data = None
 
     def add_email(self, email):
-        email_type = type(email)
-        if email_type.__name__ == 'To':
-            self.add_to(email)
-            return
-        if email_type.__name__ == 'Cc':
-            self.add_cc(email)
-            return
-        if email_type.__name__ == 'Bcc':
-            self.add_bcc(email)
-            return
-        if email_type.__name__ == 'From':
-            self.from_email = email
-            return
-        raise ValueError('Please use a To, From, Cc or Bcc object.')
+        pass
     
     def _get_unique_recipients(self, recipients):
-        unique_recipients = []
-
-        for recipient in recipients:
-            recipient_email = recipient['email'].lower() if isinstance(recipient, dict) else recipient.email.lower()
-            if all(
-                unique_recipient['email'].lower() != recipient_email for unique_recipient in unique_recipients
-            ):
-                new_unique_recipient = recipient if isinstance(recipient, dict) else recipient.get()
-                unique_recipients.append(new_unique_recipient)
-
-        return unique_recipients
+        pass
 
 
     @property
@@ -52,45 +29,29 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._get_unique_recipients(self._tos)
+        pass
 
     @tos.setter
     def tos(self, value):
-        self._tos = value
+        pass
 
     def add_to(self, email):
         """Add a single recipient to this Personalization.
 
         :type email: Email
         """
-        if email.substitutions:
-            if isinstance(email.substitutions, list):
-                for substitution in email.substitutions:
-                    self.add_substitution(substitution)
-            else:
-                self.add_substitution(email.substitutions)
-
-        if email.dynamic_template_data:
-            self.dynamic_template_data = email.dynamic_template_data
-
-        if email.subject:
-            if isinstance(email.subject, str):
-                self.subject = email.subject
-            else:
-                self.subject = email.subject.get()
-
-        self._tos.append(email.get())
+        pass
 
     @property
     def from_email(self):
-        return self._from_email
+        pass
 
     @from_email.setter
     def from_email(self, value):
-        self._from_email = value
+        pass
 
     def set_from(self, email):
-        self._from_email = email.get()
+        pass
 
     @property
     def ccs(self):
@@ -98,11 +59,11 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._get_unique_recipients(self._ccs)
+        pass
 
     @ccs.setter
     def ccs(self, value):
-        self._ccs = value
+        pass
 
     def add_cc(self, email):
         """Add a single recipient to receive a copy of this email.
@@ -110,7 +71,7 @@ class Personalization(object):
         :param email: new recipient to be CCed
         :type email: Email
         """
-        self._ccs.append(email.get())
+        pass
 
     @property
     def bccs(self):
@@ -118,11 +79,11 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._get_unique_recipients(self._bccs)
+        pass
 
     @bccs.setter
     def bccs(self, value):
-        self._bccs = value
+        pass
 
     def add_bcc(self, email):
         """Add a single recipient to receive a blind carbon copy of this email.
@@ -130,7 +91,7 @@ class Personalization(object):
         :param email: new recipient to be BCCed
         :type email: Email
         """
-        self._bccs.append(email.get())
+        pass
 
     @property
     def subject(self):
@@ -141,11 +102,11 @@ class Personalization(object):
 
         :rtype: string
         """
-        return self._subject
+        pass
 
     @subject.setter
     def subject(self, value):
-        self._subject = value
+        pass
 
     @property
     def headers(self):
@@ -153,18 +114,18 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._headers
+        pass
 
     @headers.setter
     def headers(self, value):
-        self._headers = value
+        pass
 
     def add_header(self, header):
         """Add a single Header to this Personalization.
 
         :type header: Header
         """
-        self._headers.append(header.get())
+        pass
 
     @property
     def substitutions(self):
@@ -172,21 +133,18 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._substitutions
+        pass
 
     @substitutions.setter
     def substitutions(self, value):
-        self._substitutions = value
+        pass
 
     def add_substitution(self, substitution):
         """Add a new Substitution to this Personalization.
 
         :type substitution: Substitution
         """
-        if not isinstance(substitution, dict):
-            substitution = substitution.get()
-
-        self._substitutions.append(substitution)
+        pass
 
     @property
     def custom_args(self):
@@ -194,18 +152,18 @@ class Personalization(object):
 
         :rtype: list(dict)
         """
-        return self._custom_args
+        pass
 
     @custom_args.setter
     def custom_args(self, value):
-        self._custom_args = value
+        pass
 
     def add_custom_arg(self, custom_arg):
         """Add a CustomArg to this Personalization.
 
         :type custom_arg: CustomArg
         """
-        self._custom_args.append(custom_arg.get())
+        pass
 
     @property
     def send_at(self):
@@ -215,11 +173,11 @@ class Personalization(object):
 
         :rtype: int
         """
-        return self._send_at
+        pass
 
     @send_at.setter
     def send_at(self, value):
-        self._send_at = value
+        pass
 
     @property
     def dynamic_template_data(self):
@@ -228,14 +186,11 @@ class Personalization(object):
 
         :rtype: JSON-serializable structure
         """
-        return self._dynamic_template_data
+        pass
 
     @dynamic_template_data.setter
     def dynamic_template_data(self, value):
-        if not isinstance(value, dict):
-            value = value.get()
-
-        self._dynamic_template_data = value
+        pass
 
     def get(self):
         """

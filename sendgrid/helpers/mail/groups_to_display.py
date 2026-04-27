@@ -22,7 +22,7 @@ class GroupsToDisplay(object):
 
         :rtype: array(int)
         """
-        return self._groups_to_display
+        pass
 
     @groups_to_display.setter
     def groups_to_display(self, value):
@@ -34,9 +34,7 @@ class GroupsToDisplay(object):
                       preferences page.
         :type value: array(int)
         """
-        if value is not None and len(value) > 25:
-            raise ValueError("New groups_to_display exceeds max length of 25.")
-        self._groups_to_display = value
+        pass
 
     def get(self):
         """

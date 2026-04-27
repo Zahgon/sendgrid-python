@@ -50,7 +50,7 @@ class TrackingSettings(object):
 
         :rtype: ClickTracking
         """
-        return self._click_tracking
+        pass
 
     @click_tracking.setter
     def click_tracking(self, value):
@@ -60,7 +60,7 @@ class TrackingSettings(object):
                       in your email.
         :type value: ClickTracking
         """
-        self._click_tracking = value
+        pass
 
     @property
     def open_tracking(self):
@@ -68,7 +68,7 @@ class TrackingSettings(object):
 
         :rtype: OpenTracking
         """
-        return self._open_tracking
+        pass
 
     @open_tracking.setter
     def open_tracking(self, value):
@@ -78,7 +78,7 @@ class TrackingSettings(object):
                       email.
         :type value: OpenTracking
         """
-        self._open_tracking = value
+        pass
 
     @property
     def subscription_tracking(self):
@@ -86,7 +86,7 @@ class TrackingSettings(object):
 
         :rtype: SubscriptionTracking
         """
-        return self._subscription_tracking
+        pass
 
     @subscription_tracking.setter
     def subscription_tracking(self, value):
@@ -95,7 +95,7 @@ class TrackingSettings(object):
         :param value: Settings for the subscription management link.
         :type value: SubscriptionTracking
         """
-        self._subscription_tracking = value
+        pass
 
     @property
     def ganalytics(self):
@@ -103,7 +103,7 @@ class TrackingSettings(object):
 
         :rtype: Ganalytics
         """
-        return self._ganalytics
+        pass
 
     @ganalytics.setter
     def ganalytics(self, value):
@@ -112,7 +112,7 @@ class TrackingSettings(object):
         :param value: Settings for Google Analytics.
         :type value: Ganalytics
         """
-        self._ganalytics = value
+        pass
 
     def get(self):
         """

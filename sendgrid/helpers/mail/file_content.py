@@ -18,7 +18,7 @@ class FileContent(object):
 
         :rtype: string
         """
-        return self._file_content
+        pass
 
     @file_content.setter
     def file_content(self, value):
@@ -27,7 +27,7 @@ class FileContent(object):
         :param value: The Base64 encoded content of the attachment.
         :type value: string
         """
-        self._file_content = value
+        pass
 
     def get(self):
         """

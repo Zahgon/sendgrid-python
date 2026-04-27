@@ -18,7 +18,7 @@ class GroupId(object):
 
         :rtype: integer
         """
-        return self._group_id
+        pass
 
     @group_id.setter
     def group_id(self, value):
@@ -27,7 +27,7 @@ class GroupId(object):
         :param value: The unsubscribe group to associate with this email.
         :type value: integer
         """
-        self._group_id = value
+        pass
 
     def get(self):
         """

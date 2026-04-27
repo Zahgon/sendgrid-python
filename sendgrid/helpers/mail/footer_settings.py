@@ -30,7 +30,7 @@ class FooterSettings(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -39,7 +39,7 @@ class FooterSettings(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def text(self):
@@ -47,7 +47,7 @@ class FooterSettings(object):
 
         :rtype: string
         """
-        return self._text
+        pass
 
     @text.setter
     def text(self, value):
@@ -56,7 +56,7 @@ class FooterSettings(object):
         :param value: The plain text content of your footer.
         :type value: string
         """
-        self._text = value
+        pass
 
     @property
     def html(self):
@@ -64,7 +64,7 @@ class FooterSettings(object):
 
         :rtype: string
         """
-        return self._html
+        pass
 
     @html.setter
     def html(self, value):
@@ -73,7 +73,7 @@ class FooterSettings(object):
         :param value: The HTML content of your footer.
         :type value: string
         """
-        self._html = value
+        pass
 
     def get(self):
         """

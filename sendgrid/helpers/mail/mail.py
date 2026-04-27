@@ -98,9 +98,7 @@ class Mail(object):
         :param index: index of the list on which to append the items
         :type index: int
         """
-        append_to = append_to or []
-        append_to.insert(index, new_items)
-        return append_to
+        pass
 
     def _ensure_insert(self, new_items, insert_to):
         """Ensure an item is inserted to a list or create a new empty list
@@ -110,9 +108,7 @@ class Mail(object):
         :param insert_to: the list on which to insert the items at index 0
         :type insert_to: list()
         """
-        insert_to = insert_to or []
-        insert_to.insert(0, new_items)
-        return insert_to
+        pass
 
     def _flatten_dicts(self, dicts):
         """Flatten a dict
@@ -147,48 +143,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        # Send multiple emails to multiple recipients
-        if is_multiple is True:
-            if isinstance(emails, list):
-                for email in emails:
-                    personalization = Personalization()
-                    personalization.add_email(email)
-                    self.add_personalization(personalization)
-            else:
-                personalization = Personalization()
-                personalization.add_email(emails)
-                self.add_personalization(personalization)
-            if global_substitutions is not None:
-                if isinstance(global_substitutions, list):
-                    for substitution in global_substitutions:
-                        for p in self.personalizations:
-                            p.add_substitution(substitution)
-                else:
-                    for p in self.personalizations:
-                        p.add_substitution(global_substitutions)
-        else:
-            try:
-                personalization = self._personalizations[p]
-                has_internal_personalization = True
-            except IndexError:
-                personalization = Personalization()
-                has_internal_personalization = False
-
-            if isinstance(emails, list):
-                for email in emails:
-                    personalization.add_email(email)
-            else:
-                personalization.add_email(emails)
-
-            if global_substitutions is not None:
-                if isinstance(global_substitutions, list):
-                    for substitution in global_substitutions:
-                        personalization.add_substitution(substitution)
-                else:
-                    personalization.add_substitution(global_substitutions)
-
-            if not has_internal_personalization:
-                self.add_personalization(personalization, index=p)
+        pass
 
     @property
     def personalizations(self):
@@ -196,7 +151,7 @@ class Mail(object):
 
         :rtype: list(Personalization)
         """
-        return self._personalizations
+        pass
 
     def add_personalization(self, personalization, index=0):
         """Add a Personalization object
@@ -206,8 +161,7 @@ class Mail(object):
         :param index: The index where to add the Personalization
         :type index: int
         """
-        self._personalizations = self._ensure_append(
-            personalization, self._personalizations, index)
+        pass
 
     @property
     def to(self):
@@ -227,19 +181,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        if isinstance(to_emails, list):
-            for email in to_emails:
-                if isinstance(email, str):
-                    email = To(email, None)
-                if isinstance(email, tuple):
-                    email = To(email[0], email[1])
-                self.add_to(email, global_substitutions, is_multiple, p)
-        else:
-            if isinstance(to_emails, str):
-                to_emails = To(to_emails, None)
-            if isinstance(to_emails, tuple):
-                to_emails = To(to_emails[0], to_emails[1])
-            self.add_to(to_emails, global_substitutions, is_multiple, p)
+        pass
 
     def add_to(
             self, to_email, global_substitutions=None, is_multiple=False, p=0):
@@ -255,26 +197,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-
-        if isinstance(to_email, list):
-            for email in to_email:
-                if isinstance(email, str):
-                    email = To(email, None)
-                elif isinstance(email, tuple):
-                    email = To(email[0], email[1])
-                elif not isinstance(email, Email):
-                    raise ValueError(
-                        'Please use a To/Cc/Bcc, tuple, or a str for a to_email list.'
-                    )
-                self._set_emails(email, global_substitutions, is_multiple, p)
-        else:
-            if isinstance(to_email, str):
-                to_email = To(to_email, None)
-            if isinstance(to_email, tuple):
-                to_email = To(to_email[0], to_email[1])
-            if isinstance(to_email, Email):
-                p = to_email.personalization
-            self._set_emails(to_email, global_substitutions, is_multiple, p)
+        pass
 
     @property
     def cc(self):
@@ -294,19 +217,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        if isinstance(cc_emails, list):
-            for email in cc_emails:
-                if isinstance(email, str):
-                    email = Cc(email, None)
-                if isinstance(email, tuple):
-                    email = Cc(email[0], email[1])
-                self.add_cc(email, global_substitutions, is_multiple, p)
-        else:
-            if isinstance(cc_emails, str):
-                cc_emails = Cc(cc_emails, None)
-            if isinstance(cc_emails, tuple):
-                cc_emails = To(cc_emails[0], cc_emails[1])
-            self.add_cc(cc_emails, global_substitutions, is_multiple, p)
+        pass
 
     def add_cc(
             self, cc_email, global_substitutions=None, is_multiple=False, p=0):
@@ -322,14 +233,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        if isinstance(cc_email, str):
-            cc_email = Cc(cc_email, None)
-        if isinstance(cc_email, tuple):
-            cc_email = Cc(cc_email[0], cc_email[1])
-        if isinstance(cc_email, Email):
-            p = cc_email.personalization
-        self._set_emails(
-            cc_email, global_substitutions, is_multiple=is_multiple, p=p)
+        pass
 
     @property
     def bcc(self):
@@ -354,19 +258,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        if isinstance(bcc_emails, list):
-            for email in bcc_emails:
-                if isinstance(email, str):
-                    email = Bcc(email, None)
-                if isinstance(email, tuple):
-                    email = Bcc(email[0], email[1])
-                self.add_bcc(email, global_substitutions, is_multiple, p)
-        else:
-            if isinstance(bcc_emails, str):
-                bcc_emails = Bcc(bcc_emails, None)
-            if isinstance(bcc_emails, tuple):
-                bcc_emails = Bcc(bcc_emails[0], bcc_emails[1])
-            self.add_bcc(bcc_emails, global_substitutions, is_multiple, p)
+        pass
 
     def add_bcc(
             self,
@@ -386,17 +278,7 @@ class Mail(object):
                   index
         :type p: Personalization, integer, optional
         """
-        if isinstance(bcc_email, str):
-            bcc_email = Bcc(bcc_email, None)
-        if isinstance(bcc_email, tuple):
-            bcc_email = Bcc(bcc_email[0], bcc_email[1])
-        if isinstance(bcc_email, Email):
-            p = bcc_email.personalization
-        self._set_emails(
-            bcc_email,
-            global_substitutions,
-            is_multiple=is_multiple,
-            p=p)
+        pass
 
     @property
     def subject(self):
@@ -404,7 +286,7 @@ class Mail(object):
 
         :rtype: Subject
         """
-        return self._subject
+        pass
 
     @subject.setter
     def subject(self, value):
@@ -413,25 +295,7 @@ class Mail(object):
         :param value: The subject of the email(s)
         :type value: Subject, string
         """
-        if isinstance(value, Subject):
-            if value.personalization is not None:
-                try:
-                    personalization = \
-                        self._personalizations[value.personalization]
-                    has_internal_personalization = True
-                except IndexError:
-                    personalization = Personalization()
-                    has_internal_personalization = False
-                personalization.subject = value.subject
-
-                if not has_internal_personalization:
-                    self.add_personalization(
-                        personalization,
-                        index=value.personalization)
-            else:
-                self._subject = value
-        else:
-            self._subject = Subject(value)
+        pass
 
     @property
     def headers(self):
@@ -439,7 +303,7 @@ class Mail(object):
 
         :rtype: list(Header)
         """
-        return self._headers
+        pass
 
     @property
     def header(self):
@@ -452,11 +316,7 @@ class Mail(object):
         :param value: A list of Header objects or a dict of header key/values
         :type value: Header, list(Header), dict
         """
-        if isinstance(headers, list):
-            for h in headers:
-                self.add_header(h)
-        else:
-            self.add_header(headers)
+        pass
 
     def add_header(self, header):
         """Add headers to the email globaly or to a specific Personalization
@@ -464,31 +324,7 @@ class Mail(object):
         :param value: A Header object or a dict of header key/values
         :type value: Header, dict
         """
-        if header.personalization is not None:
-            try:
-                personalization = \
-                    self._personalizations[header.personalization]
-                has_internal_personalization = True
-            except IndexError:
-                personalization = Personalization()
-                has_internal_personalization = False
-            if isinstance(header, dict):
-                (k, v) = list(header.items())[0]
-                personalization.add_header(Header(k, v))
-            else:
-                personalization.add_header(header)
-
-            if not has_internal_personalization:
-                self.add_personalization(
-                    personalization,
-                    index=header.personalization)
-        else:
-            if isinstance(header, dict):
-                (k, v) = list(header.items())[0]
-                self._headers = self._ensure_append(
-                    Header(k, v), self._headers)
-            else:
-                self._headers = self._ensure_append(header, self._headers)
+        pass
 
     @property
     def substitution(self):
@@ -501,11 +337,7 @@ class Mail(object):
         :param value: Add substitutions to the email
         :type value: Substitution, list(Substitution)
         """
-        if isinstance(substitution, list):
-            for s in substitution:
-                self.add_substitution(s)
-        else:
-            self.add_substitution(substitution)
+        pass
 
     def add_substitution(self, substitution):
         """Add a substitution to the email
@@ -513,27 +345,7 @@ class Mail(object):
         :param value: Add a substitution to the email
         :type value: Substitution
         """
-        if substitution.personalization:
-            try:
-                personalization = \
-                    self._personalizations[substitution.personalization]
-                has_internal_personalization = True
-            except IndexError:
-                personalization = Personalization()
-                has_internal_personalization = False
-            personalization.add_substitution(substitution)
-
-            if not has_internal_personalization:
-                self.add_personalization(
-                    personalization, index=substitution.personalization)
-        else:
-            if isinstance(substitution, list):
-                for s in substitution:
-                    for p in self.personalizations:
-                        p.add_substitution(s)
-            else:
-                for p in self.personalizations:
-                    p.add_substitution(substitution)
+        pass
 
     @property
     def custom_args(self):
@@ -541,11 +353,11 @@ class Mail(object):
 
         :rtype: list(CustomArg)
         """
-        return self._custom_args
+        pass
 
     @property
     def custom_arg(self):
-        return self._custom_args
+        pass
 
     @custom_arg.setter
     def custom_arg(self, custom_arg):
@@ -555,11 +367,7 @@ class Mail(object):
                       key/values
         :type value: CustomArg, list(CustomArg), dict
         """
-        if isinstance(custom_arg, list):
-            for c in custom_arg:
-                self.add_custom_arg(c)
-        else:
-            self.add_custom_arg(custom_arg)
+        pass
 
     def add_custom_arg(self, custom_arg):
         """Add custom args to the email globaly or to a specific Personalization
@@ -567,31 +375,7 @@ class Mail(object):
         :param value: A CustomArg object or a dict of custom arg key/values
         :type value: CustomArg, dict
         """
-        if not isinstance(custom_arg, dict) and custom_arg.personalization is not None:
-            try:
-                personalization = \
-                    self._personalizations[custom_arg.personalization]
-                has_internal_personalization = True
-            except IndexError:
-                personalization = Personalization()
-                has_internal_personalization = False
-            if isinstance(custom_arg, dict):
-                (k, v) = list(custom_arg.items())[0]
-                personalization.add_custom_arg(CustomArg(k, v))
-            else:
-                personalization.add_custom_arg(custom_arg)
-
-            if not has_internal_personalization:
-                self.add_personalization(
-                    personalization, index=custom_arg.personalization)
-        else:
-            if isinstance(custom_arg, dict):
-                (k, v) = list(custom_arg.items())[0]
-                self._custom_args = self._ensure_append(
-                    CustomArg(k, v), self._custom_args)
-            else:
-                self._custom_args = self._ensure_append(
-                    custom_arg, self._custom_args)
+        pass
 
     @property
     def send_at(self):
@@ -599,7 +383,7 @@ class Mail(object):
 
         :rtype: SendAt
         """
-        return self._send_at
+        pass
 
     @send_at.setter
     def send_at(self, value):
@@ -610,24 +394,7 @@ class Mail(object):
         be delivered.
         :type value: SendAt, int
         """
-        if isinstance(value, SendAt):
-            if value.personalization is not None:
-                try:
-                    personalization = \
-                        self._personalizations[value.personalization]
-                    has_internal_personalization = True
-                except IndexError:
-                    personalization = Personalization()
-                    has_internal_personalization = False
-                personalization.send_at = value.send_at
-
-                if not has_internal_personalization:
-                    self.add_personalization(
-                        personalization, index=value.personalization)
-            else:
-                self._send_at = value
-        else:
-            self._send_at = SendAt(value)
+        pass
 
     @property
     def dynamic_template_data(self):
@@ -640,19 +407,7 @@ class Mail(object):
         :param value: Data for a transactional template
         :type value: DynamicTemplateData, a JSON-serializable structure
         """
-        if not isinstance(value, DynamicTemplateData):
-            value = DynamicTemplateData(value)
-        try:
-            personalization = self._personalizations[value.personalization]
-            has_internal_personalization = True
-        except IndexError:
-            personalization = Personalization()
-            has_internal_personalization = False
-        personalization.dynamic_template_data = value.dynamic_template_data
-
-        if not has_internal_personalization:
-            self.add_personalization(
-                personalization, index=value.personalization)
+        pass
 
     @property
     def from_email(self):
@@ -660,7 +415,7 @@ class Mail(object):
 
         :rtype: From
         """
-        return self._from_email
+        pass
 
     @from_email.setter
     def from_email(self, value):
@@ -669,11 +424,7 @@ class Mail(object):
         :param value: The email address of the sender
         :type value: From, str, tuple
         """
-        if isinstance(value, str):
-            value = From(value, None)
-        if isinstance(value, tuple):
-            value = From(value[0], value[1])
-        self._from_email = value
+        pass
 
     @property
     def reply_to(self):
@@ -681,7 +432,7 @@ class Mail(object):
 
         :rtype: ReplyTo
         """
-        return self._reply_to
+        pass
 
     @reply_to.setter
     def reply_to(self, value):
@@ -690,11 +441,7 @@ class Mail(object):
         :param value: The reply to email address
         :type value: ReplyTo, str, tuple
         """
-        if isinstance(value, str):
-            value = ReplyTo(value, None)
-        if isinstance(value, tuple):
-            value = ReplyTo(value[0], value[1])
-        self._reply_to = value
+        pass
 
     @property
     def reply_to_list(self):
@@ -702,7 +449,7 @@ class Mail(object):
 
         :rtype: list(ReplyTo), tuple
         """
-        return self._reply_to_list
+        pass
 
     @reply_to_list.setter
     def reply_to_list(self, value):
@@ -711,16 +458,7 @@ class Mail(object):
         :param value: A list of ReplyTo email addresses
         :type value: list(ReplyTo), tuple
         """
-        if isinstance(value, list):
-            for reply in value:
-                if isinstance(reply, ReplyTo):
-                    if not isinstance(reply.email, str):
-                        raise ValueError('You must provide an email for each entry in a reply_to_list')
-                else:
-                    raise ValueError(
-                        'Please use a list of ReplyTos for a reply_to_list.'
-                    )
-            self._reply_to_list = value
+        pass
 
     @property
     def contents(self):
@@ -728,7 +466,7 @@ class Mail(object):
 
         :rtype: list(Content)
         """
-        return self._contents
+        pass
 
     @property
     def content(self):
@@ -741,11 +479,7 @@ class Mail(object):
         :param contents: The content(s) of the email
         :type contents: Content, list(Content)
         """
-        if isinstance(contents, list):
-            for c in contents:
-                self.add_content(c)
-        else:
-            self.add_content(contents)
+        pass
 
     def add_content(self, content, mime_type=None):
         """Add content to the email
@@ -755,32 +489,7 @@ class Mail(object):
         :param mime_type: Override the mime type
         :type mime_type: MimeType, str
         """
-        if isinstance(content, str):
-            content = Content(mime_type, content)
-        # Content of mime type text/plain must always come first, followed by text/x-amp-html and then text/html
-        if content.mime_type == MimeType.text:
-            self._contents = self._ensure_insert(content, self._contents)
-        elif content.mime_type == MimeType.amp:
-            if self._contents:
-                for _content in self._contents:
-                    # this is written in the context that plain text content will always come earlier than the html content
-                    if _content.mime_type == MimeType.text:
-                        index = 1
-                        break
-                    elif _content.mime_type == MimeType.html:
-                        index = 0
-                        break
-            else:
-                index = 0
-            self._contents = self._ensure_append(
-                content, self._contents, index=index)
-        else:
-            if self._contents:
-                index = len(self._contents)
-            else:
-                index = 0
-            self._contents = self._ensure_append(
-                content, self._contents, index=index)
+        pass
 
     @property
     def attachments(self):
@@ -788,7 +497,7 @@ class Mail(object):
 
         :rtype: list(Attachment)
         """
-        return self._attachments
+        pass
 
     @property
     def attachment(self):
@@ -801,11 +510,7 @@ class Mail(object):
         :param attachment: Add attachment(s) to this email
         :type attachment: Attachment, list(Attachment)
         """
-        if isinstance(attachment, list):
-            for a in attachment:
-                self.add_attachment(a)
-        else:
-            self.add_attachment(attachment)
+        pass
 
     def add_attachment(self, attachment):
         """Add an attachment to this email
@@ -813,7 +518,7 @@ class Mail(object):
         :param attachment: Add an attachment to this email
         :type attachment: Attachment
         """
-        self._attachments = self._ensure_append(attachment, self._attachments)
+        pass
 
     @property
     def template_id(self):
@@ -821,7 +526,7 @@ class Mail(object):
 
         :rtype: TemplateId
         """
-        return self._template_id
+        pass
 
     @template_id.setter
     def template_id(self, value):
@@ -830,10 +535,7 @@ class Mail(object):
         :param value: The transactional template id for this email
         :type value: TemplateId
         """
-        if isinstance(value, TemplateId):
-            self._template_id = value
-        else:
-            self._template_id = TemplateId(value)
+        pass
 
     @property
     def sections(self):
@@ -841,7 +543,7 @@ class Mail(object):
 
         :rtype: Section
         """
-        return self._sections
+        pass
 
     @property
     def section(self):
@@ -853,11 +555,7 @@ class Mail(object):
 
         :rtype: Section, list(Section)
         """
-        if isinstance(section, list):
-            for h in section:
-                self.add_section(h)
-        else:
-            self.add_section(section)
+        pass
 
     def add_section(self, section):
         """A block section of code to be used as substitutions
@@ -865,7 +563,7 @@ class Mail(object):
         :param section: A block section of code to be used as substitutions
         :type section: Section
         """
-        self._sections = self._ensure_append(section, self._sections)
+        pass
 
     @property
     def categories(self):
@@ -873,7 +571,7 @@ class Mail(object):
 
         :rtype: list(Category)
         """
-        return self._categories
+        pass
 
     @property
     def category(self):
@@ -885,18 +583,14 @@ class Mail(object):
 
         :rtype: list(Category)
         """
-        if isinstance(categories, list):
-            for c in categories:
-                self.add_category(c)
-        else:
-            self.add_category(categories)
+        pass
 
     def add_category(self, category):
         """Add a category assigned to this message
 
         :rtype: Category
         """
-        self._categories = self._ensure_append(category, self._categories)
+        pass
 
     @property
     def batch_id(self):
@@ -904,7 +598,7 @@ class Mail(object):
 
         :rtype: BatchId
         """
-        return self._batch_id
+        pass
 
     @batch_id.setter
     def batch_id(self, value):
@@ -913,7 +607,7 @@ class Mail(object):
         :param value: The batch id for this email
         :type value: BatchId
         """
-        self._batch_id = value
+        pass
 
     @property
     def asm(self):
@@ -921,7 +615,7 @@ class Mail(object):
 
         :rtype: Asm
         """
-        return self._asm
+        pass
 
     @asm.setter
     def asm(self, value):
@@ -930,7 +624,7 @@ class Mail(object):
         :param value: An object specifying unsubscribe behavior.
         :type value: Asm
         """
-        self._asm = value
+        pass
 
     @property
     def ip_pool_name(self):
@@ -938,7 +632,7 @@ class Mail(object):
 
         :rtype: IpPoolName
         """
-        return self._ip_pool_name
+        pass
 
     @ip_pool_name.setter
     def ip_pool_name(self, value):
@@ -947,7 +641,7 @@ class Mail(object):
         :paran value: The IP Pool that you would like to send this email from
         :type value: IpPoolName
         """
-        self._ip_pool_name = value
+        pass
 
     @property
     def mail_settings(self):
@@ -955,7 +649,7 @@ class Mail(object):
 
         :rtype: MailSettings
         """
-        return self._mail_settings
+        pass
 
     @mail_settings.setter
     def mail_settings(self, value):
@@ -964,7 +658,7 @@ class Mail(object):
         :param value: The mail settings for this email
         :type value: MailSettings
         """
-        self._mail_settings = value
+        pass
 
     @property
     def tracking_settings(self):
@@ -972,7 +666,7 @@ class Mail(object):
 
         :rtype: TrackingSettings
         """
-        return self._tracking_settings
+        pass
 
     @tracking_settings.setter
     def tracking_settings(self, value):
@@ -981,7 +675,7 @@ class Mail(object):
         :param value: The tracking settings for this email
         :type value: TrackingSettings
         """
-        self._tracking_settings = value
+        pass
 
     def get(self):
         """
@@ -1022,20 +716,4 @@ class Mail(object):
         :type message: email.message.EmailMessage
         :rtype: Mail
         """
-        mail = cls(
-            from_email=Email(message.get('From')),
-            subject=message.get('Subject'),
-            to_emails=Email(message.get('To')),
-        )
-        try:
-            body = message.get_content()
-        except AttributeError:
-            # Python2
-            body = message.get_payload()
-        mail.add_content(Content(
-            message.get_content_type(),
-            body.strip()
-        ))
-        for k, v in message.items():
-            mail.add_header(Header(k, v))
-        return mail
+        pass

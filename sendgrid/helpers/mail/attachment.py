@@ -67,7 +67,7 @@ class Attachment(object):
 
         :rtype: FileContent
         """
-        return self._file_content
+        pass
 
     @file_content.setter
     def file_content(self, value):
@@ -76,10 +76,7 @@ class Attachment(object):
         :param value: The Base64 encoded content of the attachment
         :type value: FileContent, string
         """
-        if isinstance(value, FileContent):
-            self._file_content = value
-        else:
-            self._file_content = FileContent(value)
+        pass
 
     @property
     def file_name(self):
@@ -87,7 +84,7 @@ class Attachment(object):
 
         :rtype: FileName
         """
-        return self._file_name
+        pass
 
     @file_name.setter
     def file_name(self, value):
@@ -96,10 +93,7 @@ class Attachment(object):
         :param file_name: The filename of the attachment
         :type file_name: FileName, string
         """
-        if isinstance(value, FileName):
-            self._file_name = value
-        else:
-            self._file_name = FileName(value)
+        pass
 
     @property
     def file_type(self):
@@ -107,7 +101,7 @@ class Attachment(object):
 
         :rtype: FileType
         """
-        return self._file_type
+        pass
 
     @file_type.setter
     def file_type(self, value):
@@ -116,10 +110,7 @@ class Attachment(object):
         :param file_type: The MIME type of the content you are attaching
         :type file_type FileType, string, optional
         """
-        if isinstance(value, FileType):
-            self._file_type = value
-        else:
-            self._file_type = FileType(value)
+        pass
 
     @property
     def disposition(self):
@@ -134,7 +125,7 @@ class Attachment(object):
 
         :rtype: Disposition
         """
-        return self._disposition
+        pass
 
     @disposition.setter
     def disposition(self, value):
@@ -159,10 +150,7 @@ class Attachment(object):
                             of the two choices.
         :type disposition: Disposition, string, optional
         """
-        if isinstance(value, Disposition):
-            self._disposition = value
-        else:
-            self._disposition = Disposition(value)
+        pass
 
     @property
     def content_id(self):
@@ -173,7 +161,7 @@ class Attachment(object):
 
         :rtype: string
         """
-        return self._content_id
+        pass
 
     @content_id.setter
     def content_id(self, value):
@@ -188,10 +176,7 @@ class Attachment(object):
                            be displayed within the email body.
         :type content_id: ContentId, string, optional
         """
-        if isinstance(value, ContentId):
-            self._content_id = value
-        else:
-            self._content_id = ContentId(value)
+        pass
 
     def get(self):
         """

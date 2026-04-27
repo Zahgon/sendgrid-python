@@ -36,7 +36,7 @@ class Disposition(object):
 
         :rtype: string
         """
-        return self._disposition
+        pass
 
     @disposition.setter
     def disposition(self, value):
@@ -60,7 +60,7 @@ class Disposition(object):
            choices.
         :type value: string
         """
-        self._disposition = value
+        pass
 
     def get(self):
         """

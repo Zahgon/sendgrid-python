@@ -18,7 +18,7 @@ class FileName(object):
 
         :rtype: string
         """
-        return self._file_name
+        pass
 
     @file_name.setter
     def file_name(self, value):
@@ -27,7 +27,7 @@ class FileName(object):
         :param value: The file name of the attachment.
         :type value: string
         """
-        self._file_name = value
+        pass
 
     def get(self):
         """

@@ -24,7 +24,7 @@ class ClickTracking(object):
 
         :rtype: boolean
         """
-        return self._enable
+        pass
 
     @enable.setter
     def enable(self, value):
@@ -33,7 +33,7 @@ class ClickTracking(object):
         :param value: Indicates if this setting is enabled.
         :type value: boolean
         """
-        self._enable = value
+        pass
 
     @property
     def enable_text(self):
@@ -42,7 +42,7 @@ class ClickTracking(object):
 
         :rtype: boolean
         """
-        return self._enable_text
+        pass
 
     @enable_text.setter
     def enable_text(self, value):
@@ -53,7 +53,7 @@ class ClickTracking(object):
         text/plain portion of your email.
         :type value: boolean
         """
-        self._enable_text = value
+        pass
 
     def get(self):
         """

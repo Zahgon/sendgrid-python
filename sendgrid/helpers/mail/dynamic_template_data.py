@@ -27,7 +27,7 @@ class DynamicTemplateData(object):
 
         :rtype: A JSON-serializable structure
         """
-        return self._dynamic_template_data
+        pass
 
     @dynamic_template_data.setter
     def dynamic_template_data(self, value):
@@ -36,7 +36,7 @@ class DynamicTemplateData(object):
         :param value: Data for a transactional template.
         :type value: A JSON-serializable structure
         """
-        self._dynamic_template_data = value
+        pass
 
     @property
     def personalization(self):
@@ -44,7 +44,7 @@ class DynamicTemplateData(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -54,7 +54,7 @@ class DynamicTemplateData(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def __str__(self):
         """Get a JSON representation of this object.

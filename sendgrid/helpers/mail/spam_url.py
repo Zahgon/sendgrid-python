@@ -21,7 +21,7 @@ class SpamUrl(object):
 
         :rtype: string
         """
-        return self._spam_url
+        pass
 
     @spam_url.setter
     def spam_url(self, value):
@@ -32,7 +32,7 @@ class SpamUrl(object):
                       email along with the spam report to be sent to.
         :type value: string
         """
-        self._spam_url = value
+        pass
 
     def get(self):
         """

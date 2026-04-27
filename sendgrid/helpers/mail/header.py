@@ -35,7 +35,7 @@ class Header(object):
 
         :rtype: string
         """
-        return self._key
+        pass
 
     @key.setter
     def key(self, value):
@@ -44,7 +44,7 @@ class Header(object):
         :param value: The name of the header.
         :type value: string
         """
-        self._key = value
+        pass
 
     @property
     def value(self):
@@ -52,7 +52,7 @@ class Header(object):
 
         :rtype: string
         """
-        return self._value
+        pass
 
     @value.setter
     def value(self, value):
@@ -61,7 +61,7 @@ class Header(object):
         :param value: The value of the header.
         :type value: string
         """
-        self._value = value
+        pass
 
     @property
     def personalization(self):
@@ -69,7 +69,7 @@ class Header(object):
 
         :rtype: Personalization, integer
         """
-        return self._personalization
+        pass
 
     @personalization.setter
     def personalization(self, value):
@@ -79,7 +79,7 @@ class Header(object):
                       index
         :type value: Personalization, integer
         """
-        self._personalization = value
+        pass
 
     def get(self):
         """

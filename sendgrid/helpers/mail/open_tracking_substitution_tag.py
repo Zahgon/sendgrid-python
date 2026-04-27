@@ -23,7 +23,7 @@ class OpenTrackingSubstitutionTag(object):
 
         :rtype: string
         """
-        return self._open_tracking_substitution_tag
+        pass
 
     @open_tracking_substitution_tag.setter
     def open_tracking_substitution_tag(self, value):
@@ -36,7 +36,7 @@ class OpenTrackingSubstitutionTag(object):
         tag will be replaced by the open tracking pixel.
         :type value: string
         """
-        self._open_tracking_substitution_tag = value
+        pass
 
     def get(self):
         """
